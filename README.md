@@ -68,6 +68,8 @@ addpath('scripts');
 ci_performance_guardrail
 ```
 
+The repository also enforces the default baseline metadata on push and pull request via CI, while the scheduled benchmark remains informational and reports threshold drift without failing the workflow.
+
 Run profiling workflow (default output to `%TEMP%`):
 
 ```matlab

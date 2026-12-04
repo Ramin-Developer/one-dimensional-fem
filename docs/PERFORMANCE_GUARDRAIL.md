@@ -4,7 +4,7 @@
 
 The scheduled and manually dispatched CI guardrail is informational: threshold exceedances produce warnings and a job summary but do not fail the workflow. Correctness tests remain the hard gate.
 
-Benchmark timing excludes one warm-up solve per mesh so JIT compilation and persistent Gauss-rule initialization do not distort medians. Five measured repeats are used by default.
+On pull requests and pushes, CI also validates the default baseline metadata itself so the version format and default runtime thresholds cannot silently drift below the recorded reference medians. Benchmark timing excludes one warm-up solve per mesh so JIT compilation and persistent Gauss-rule initialization do not distort medians. Five measured repeats are used by default.
 
 ## Baseline
 
