@@ -46,3 +46,17 @@ denseBytes = 100000 .* ones(numel(numElements), 1);
 sparseBytes = denseBytes .* ratios(:);
 memoryStats = [numElements(:), sparseBytes, denseBytes, ratios(:)];
 end
+
+function testBaselineVersionAndThresholdsAreValidated(~)
+baseline = performance_baseline;
+validate_performance_baseline(baseline);
+
+baseline.version = 'baseline-v1';
+assertError(@() validate_performance_baseline(baseline), ...
+    'validate_performance_baseline:InvalidVersion');
+
+baseline.version = 'p3-2026-07-31';
+baseline.medianThresholdSeconds = baseline.referenceMedianSeconds(:) .* 0.2;
+assertError(@() validate_performance_baseline(baseline), ...
+    'validate_performance_baseline:ThresholdMismatch');
+end
