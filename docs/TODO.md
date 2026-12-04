@@ -17,6 +17,7 @@ This file collects future maintenance ideas and follow-up work that is not yet s
 - [x] Execute MZ6 in [MODERNIZATION_WAVE2.md](MODERNIZATION_WAVE2.md): add compute API golden-contract snapshots.
 - [x] Execute MZ7 in [MODERNIZATION_WAVE2.md](MODERNIZATION_WAVE2.md): add focused CI matrix for modernization checks.
 - [x] Execute MZ8 in [MODERNIZATION_WAVE2.md](MODERNIZATION_WAVE2.md): consolidate MATLAB run entrypoints.
+- [x] Execute MZ9 in [MODERNIZATION_WAVE2.md](MODERNIZATION_WAVE2.md): document the baseline runtime evidence refresh policy.
 
 ## Status
 

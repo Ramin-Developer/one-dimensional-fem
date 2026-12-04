@@ -1,4 +1,16 @@
 {
+	"editor.renderWhitespace": "boundary",
+	"editor.rulers": [120],
+	"editor.wordWrap": "bounded",
+	"editor.wordWrapColumn": 120,
+	"editor.wrappingIndent": "same",
+	"files.eol": "\n",
+	"files.insertFinalNewline": true,
+	"files.trimTrailingWhitespace": true,
+	"rewrap.autoWrap.enabled": false,
+	"rewrap.doubleSentenceSpacing": false,
+	"rewrap.wrappingColumn": 120,
+	"cSpell.enabled": true,
 	"latex-workshop.formatting.latex": "latexindent",
 	"latex-workshop.formatting.latexindent.path": "latexindent",
 	"latex-workshop.formatting.latexindent.args": [
@@ -7,8 +19,22 @@
 		"%TMPFILE%",
 		"-l=%WORKSPACE_FOLDER%/.latexindent.yaml"
 	],
+	"[markdown]": {
+		"files.trimTrailingWhitespace": false
+	},
 	"[latex]": {
 		"editor.defaultFormatter": "James-Yu.latex-workshop",
-		"editor.formatOnSave": true
+		"editor.formatOnSave": true,
+		"editor.rulers": [120],
+		"editor.wordWrap": "bounded",
+		"editor.wordWrapColumn": 120,
+		"editor.wrappingIndent": "same"
+	},
+	"[matlab]": {
+		"editor.insertSpaces": true,
+		"editor.rulers": [120],
+		"editor.tabSize": 4,
+		"editor.wordWrap": "bounded",
+		"editor.wordWrapColumn": 120
 	}
 }

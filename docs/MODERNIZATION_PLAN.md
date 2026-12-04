@@ -47,9 +47,16 @@ The ranked corrective roadmap is maintained in [REFACTOR_PLAN.md](REFACTOR_PLAN.
 
 ## Next Action
 
-Execute MZ9 from [MODERNIZATION_WAVE2.md](MODERNIZATION_WAVE2.md): baseline runtime evidence refresh policy.
+No further ranked modernization work is open in the current roadmap.
 
 ## Session Log
+
+- Date: 2026-12-04
+- Branch: chore/shared-baseline-20260812
+- What changed: Finalized the remaining MZ9 governance task by documenting the baseline refresh policy in the performance guardrail and synchronizing the wave-plan and backlog status to the completed state.
+- Tests run: `pwsh ./scripts/check_docs_quality.ps1` passed locally.
+- Next action: none in ranked roadmap.
+
 
 - Date: 2026-08-01
 - Branch: modernize/mz8-entrypoints-20260801
