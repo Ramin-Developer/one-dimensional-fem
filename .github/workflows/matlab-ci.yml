@@ -68,6 +68,27 @@ jobs:
             assert(all([results.Passed]), 'Compute API contract test failures detected.');
             disp('Compute API contract checks passed.');
 
+  performance-baseline-validation:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up MATLAB
+        uses: matlab-actions/setup-matlab@v3
+
+      - name: Validate performance baseline metadata
+        uses: matlab-actions/run-command@v3
+        with:
+          command: |
+            addpath('scripts');
+            baseline = performance_baseline;
+            validate_performance_baseline(baseline);
+            disp('Performance baseline metadata validation passed.');
+
   performance-guardrail:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
