@@ -22,4 +22,5 @@ This file collects future maintenance ideas and follow-up work that is not yet s
 ## Status
 
 - Ranked roadmap execution is complete through C2.
-- This file remains a concise index of unscheduled follow-up work.
+- The repository is currently in a stable post-roadmap state with no open ranked implementation work.
+- This file remains a concise index of unscheduled follow-up work, and any new task should be kept small and explicitly scoped.

@@ -26,6 +26,10 @@ This is the canonical navigation page for project plans, status, architecture, a
 - Tests: [../tests/](../tests/)
 - Scripts/tooling: [../scripts/](../scripts/)
 
+## Status
+
+The ranked roadmap work is complete through the current modernization wave, and the repo is currently in a stable post-roadmap state. Future additions should stay small, scoped, and maintenance-oriented unless a new ranked objective is introduced.
+
 ## Backlog
 
 A lightweight backlog of future follow-up ideas is maintained in [TODO.md](TODO.md).
