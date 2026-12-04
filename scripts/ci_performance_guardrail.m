@@ -61,6 +61,14 @@ baseline.memoryThresholdRatio = memoryThresholdRatio;
 if ~usesDefaultMeshes
     baseline.referenceMedianSeconds = nan(size(numElementsList));
 end
+
+if usesDefaultMeshes
+    assert(all(medianThresholdSeconds(:) >= baseline.referenceMedianSeconds(:)), ...
+        'ci_performance_guardrail:InvalidThresholds', ...
+        'medianThresholdSeconds must not be lower than the current reference medians for the default mesh set.');
+    validate_performance_baseline(baseline);
+end
+
 [timings, memoryStats] = benchmark_solver(repeatCount, numElementsList);
 status = evaluate_performance_guardrail(timings, memoryStats, baseline);
 
