@@ -18,6 +18,20 @@ Baseline version: `p3-2026-07-31`
 
 Runtime limits are five times the local warmed reference to accommodate shared-runner variability. Memory ratios are deterministic and use tighter margins. Custom mesh lists remain informational unless explicit thresholds are supplied.
 
+## Baseline refresh policy
+
+Use the baseline as a controlled evidence artifact, not as a default target for noisy or opportunistic tuning.
+
+A baseline refresh is allowed only when all of the following are true:
+
+1. The change is intentional and behavior-preserving, and the reason is documented in the PR description.
+2. The complete correctness suite passes before and after the change, including the regression checks used by CI.
+3. At least five warmed repeats are captured for the affected mesh sizes and recorded in `scripts/performance_baseline.m`.
+4. The guardrail is evaluated with the updated baseline and the observed deltas are reviewed for real signal rather than runner noise.
+5. The refresh is limited to the solver change being justified; unrelated benchmark drift is not silently folded into the same update.
+
+Baseline refreshes should be auditable: keep the version string, observed medians, and rationale together so future readers can tell when and why the reference moved.
+
 ## Updating
 
 Change `scripts/performance_baseline.m` only after an intentional solver change. Capture at least five warmed repeats, run the complete correctness suite, document the reason, and retain informational limits until results are stable across CI runs.

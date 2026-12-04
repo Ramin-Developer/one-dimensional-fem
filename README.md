@@ -21,6 +21,10 @@ cd('src/matlab');
 Main_Program
 ```
 
+## Shared Workflow Baseline
+
+These workflow updates are implemented using the shared baseline from [developer-workflow](https://github.com/Ramin-Developer/developer-workflow), while preserving the project-specific MATLAB and LaTeX settings for this repo.
+
 ## Running Tests
 
 Run smoke checks:

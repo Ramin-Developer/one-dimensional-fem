@@ -51,13 +51,17 @@ Acceptance criteria:
 
 ### MZ9. Baseline runtime evidence refresh policy
 
-Scope:
+[x] Scope:
 - Document when and how to refresh performance baselines after intended behavior-preserving refactors.
 - Add checklist criteria for accepting baseline refresh PRs.
+
+Status:
+- Complete. The policy now lives in `docs/PERFORMANCE_GUARDRAIL.md` and requires an explicit justification, correctness proof, warmed-repeat evidence, and review of guardrail deltas before any baseline update is accepted.
 
 Acceptance criteria:
 - Baseline updates are reproducible and auditable.
 - Guardrail noise from accidental baseline churn is minimized.
+- Refreshes are documented in the PR and tied to the solver change being justified.
 
 ## Suggested Execution Order
 
